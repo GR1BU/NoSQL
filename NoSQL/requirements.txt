@@ -1,0 +1,7 @@
+mongoengine
+redis
+pymongo
+dnspython
+mongoengine
+pika
+faker
